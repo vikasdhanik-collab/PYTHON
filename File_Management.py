@@ -1,4 +1,4 @@
-from pathlib import Path   #for takint path of the file
+from pathlib import Path   #for taking path of the file
 import os
 
 def read_file():
